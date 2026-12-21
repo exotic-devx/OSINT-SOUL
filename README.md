@@ -19,6 +19,12 @@
 
 ---
 
+## Screenshots
+
+<p align="center">
+  <img src="test.png" alt="OSINT SOUL application screenshot" width="900">
+</p>
+
 ## Overview
 
 **OSINT SOUL** is a Python desktop application built with **PySide6** and **SQLite**. It brings several established open-source intelligence tools into one interface, with automatic input detection, tool installation and management, a live terminal, scan history and report export.
